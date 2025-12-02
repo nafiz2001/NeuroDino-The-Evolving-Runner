@@ -1,0 +1,24 @@
+Missing required configuration item in [DefaultGenome] section: 'structural_mutation_surer'
+This parameter must be explicitly specified in your configuration file.
+Suggested value: structural_mutation_surer = default
+
+Traceback (most recent call last):
+  File "C:\Users\nafiz\Desktop\Project Ultra\NEAT Algorithm\debug_neat.py", line 9, in run
+    config = neat.Config(neat.DefaultGenome, neat.DefaultReproduction,
+                         neat.DefaultSpeciesSet, neat.DefaultStagnation,
+                         config_path)
+  File "C:\Users\nafiz\AppData\Local\Programs\Python\Python314\Lib\site-packages\neat\config.py", line 190, in __init__
+    self.genome_config = genome_type.parse_config(genome_dict)
+                         ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\nafiz\AppData\Local\Programs\Python\Python314\Lib\site-packages\neat\genome.py", line 189, in parse_config
+    return DefaultGenomeConfig(param_dict, cls.__name__)
+  File "C:\Users\nafiz\AppData\Local\Programs\Python\Python314\Lib\site-packages\neat\genome.py", line 50, in __init__
+    setattr(self, p.name, p.interpret(params, section_name))
+                          ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nafiz\AppData\Local\Programs\Python\Python314\Lib\site-packages\neat\config.py", line 56, in interpret
+    raise RuntimeError(
+    ...<3 lines>...
+    )
+RuntimeError: Missing required configuration item in [DefaultGenome] section: 'structural_mutation_surer'
+This parameter must be explicitly specified in your configuration file.
+Suggested value: structural_mutation_surer = default

@@ -1,0 +1,10 @@
+list index out of range
+
+Traceback (most recent call last):
+  File "C:\Users\nafiz\Desktop\Project Ultra\NEAT Algorithm\main.py", line 87, in eval_genomes
+    dinosaur.update([]) # No user input needed, AI controls
+    ~~~~~~~~~~~~~~~^^^^
+  File "C:\Users\nafiz\Desktop\Project Ultra\NEAT Algorithm\Dinosaur.py", line 30, in update
+    if userInput[pygame.K_UP] and not self.dino_jump:
+       ~~~~~~~~~^^^^^^^^^^^^^
+IndexError: list index out of range
